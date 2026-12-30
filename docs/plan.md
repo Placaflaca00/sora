@@ -59,11 +59,12 @@ La metáfora del cielo y el clima es habitual en mindfulness y en ACT, más que 
 
 ## 5. Versión 1
 
-1. **Hoy:** Sora, el clima y la intensidad.
-2. **Atravesar:** una habilidad guiada de 1 a 3 minutos. Al final se vuelve a preguntar la intensidad.
-3. **Mis cielos:** calendario y qué ayudó.
-4. **Aprender:** las 5 habilidades con sus fuentes.
-5. **Ayuda ahora:** visible en todas las pantallas y sin conexión.
+1. **Conocerte:** un cuestionario por partes que arma la guía de cada persona ([borrador](cuestionario.md)).
+2. **Hoy:** Sora, el clima y la intensidad.
+3. **Atravesar:** una habilidad guiada de 1 a 3 minutos. Al final se vuelve a preguntar la intensidad.
+4. **Mis cielos:** calendario y qué ayudó.
+5. **Aprender:** las 5 habilidades con sus fuentes, en el orden y el formato de su guía.
+6. **Ayuda ahora:** visible en todas las pantallas y sin conexión.
 
 Fuera de la versión 1: cuentas, chat con IA, comunidad, diagnósticos, suscripciones y otros países.
 
