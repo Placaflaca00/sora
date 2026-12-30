@@ -28,9 +28,25 @@ Como en Flo, Sora empieza preguntando. Con las respuestas arma la guía de cada 
 | D1 | ¿Tenés algún problema de salud por el que debas evitar frío o ejercicio intenso? | Oculta ejercicios riesgosos | Antes de mostrar esos ejercicios | [3] |
 | D2 | ¿Estás en terapia ahora? | Cómo complementar lo que ya trabaja | Después | Pendiente |
 | D3 | ¿A quién podés llamar cuando estás mal? | Contacto en "Ayuda ahora" | Día 1 | Pendiente |
-| E1 | ¿Te identificás con algo de esto? Autista, TDAH, otra, prefiero no decir | Ejemplos y lecciones propias. Opcional | Después | [1], [4] |
+| E1 | ¿Un profesional te diagnosticó algo? Sí, no, prefiero no decir | Si dice que sí, pasa a E2 | Día 1, opcional | [1], [4] |
+| E2 | ¿Qué te diagnosticaron? Lista para elegir, con "otro" | Ejemplos y lecciones propias | Día 1, opcional | [1], [4] |
+| E3 | Aunque no tengas diagnóstico, ¿te identificás con algo de esto? | Igual que E2 | Después, opcional | [1], [4] |
 
 Las preguntas sobre autolesión o suicidio las redacta la psicóloga, junto con lo que la app hace según la respuesta.
+
+## Diagnóstico: cómo se confirma
+
+**Decisión pendiente.** La idea original es que la persona suba su diagnóstico (PDF, imagen o Word) y que una IA lo lea y lo valide, incluido el nombre del profesional.
+
+Una IA puede **leer** el documento, pero no puede **asegurar** que sea auténtico. Las entidades médicas que tratan el tema dicen que cada vez es más difícil detectar falsificaciones con certeza, y recomiendan confirmar con quien lo firmó [5], [6]. Buscar al profesional en el registro del Ministerio [7] prueba que existe, no que haya firmado ese papel. Falta confirmar si ese registro incluye psicólogos.
+
+| Nivel | Cómo funciona | Qué tan seguro es | Datos que se exponen | Propuesta |
+|---|---|---|---|---|
+| 1. La persona lo dice | Responde E1 y E2 | Se confía en ella | Mínimos, solo en su teléfono | Versión 1 |
+| 2. Código del profesional | La psicóloga genera un código y se lo da a su paciente | El más alto: confirma quien diagnosticó o trata | Pocos: el código y la guía elegida | Versión 2 |
+| 3. Subir el documento | La app lee el archivo y completa las respuestas; la persona las confirma y el archivo se borra | No prueba autenticidad | Muchos: nombre, cédula, diagnóstico, medicación | Solo para no escribir a mano, y leyendo dentro del teléfono |
+
+Si el documento se enviara a una IA externa, Apple exige avisar con claridad y pedir permiso explícito antes (regla 5.1.2) [8], y los datos de salud dejarían de estar solo en el teléfono.
 
 ## Ejemplo: guía para una persona autista
 
@@ -63,3 +79,7 @@ Leídas en resumen o extracto; falta leerlas completas.
 2. [Alexitimia en usuarios de una clínica de autismo adulto: relación con el procesamiento sensorial y la salud mental](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10742835/).
 3. [Hoja TIPP, copia de la Universidad de Wisconsin](https://www.pediatrics.wisc.edu/wp-content/uploads/2025/03/TIPP-Skills.pdf).
 4. Huntjens y cols. (2024). [Efectividad y seguridad de DBT para ideación y conducta suicida en adultos autistas](https://www.cambridge.org/core/journals/psychological-medicine/article/effectiveness-and-safety-of-dialectical-behavior-therapy-for-suicidal-ideation-and-behavior-in-autistic-adults-a-pragmatic-randomized-controlled-trial/4464CA3C0D3DDEF5F3A4BD45415B9B50).
+5. CMPA (Canadá). [Certificados médicos: ¿reales o falsos?](https://www.cmpa-acpm.ca/en/advice-publications/browse-articles/2023/doctors-certificates-real-or-fake)
+6. Casebook Ireland (2025). [Faking it](https://read.nxtbook.com/mps/casebook/casebook_ireland_volume_33_issue_1_june_2025/faking_it.html).
+7. Ministerio de Salud (Paraguay). [Datos de profesionales de salud pueden consultarse vía web](https://www.mspbs.gov.py/portal/25399/datos-de-profesionales-de-salud-pueden-consultarse-via-web.html).
+8. TechCrunch (2025). [Nuevas reglas de Apple sobre datos personales e IA de terceros](https://techcrunch.com/2025/11/13/apples-new-app-review-guidelines-clamp-down-on-apps-sharing-personal-data-with-third-party-ai).
